@@ -1,0 +1,34 @@
+<?php
+const VIEW_FE_404 = 'frontends.common.404';
+const VIEW_FE_HOME = "frontends.home.index";
+const VIEW_FE_HOME_NEW_POST ="frontends.home.new_post";
+const VIEW_FE_HOME_TYPE1 ="frontends.home.type1";
+const VIEW_FE_HOME_TYPE2 ="frontends.home.type2";
+const VIEW_FE_HOME_TYPE3 ="frontends.home.type3";
+const VIEW_FE_HOME_TYPE4 ="frontends.home.type4";
+const VIEW_FE_HOME_TYPE5 ="frontends.home.type5";
+const VIEW_FE_HOME_TYPE6 ="frontends.home.type6";
+const VIEW_FE_HOME_ADS_728X90 ="frontends.home.ads728x90";
+const VIEW_FE_HOME_ADS_970X90 ="frontends.home.ads970x90";
+const VIEW_FE_HOME_SIDEBAR1 ="frontends.home.sidebar1";
+const VIEW_FE_HOME_SIDEBAR2 ="frontends.home.sidebar2";
+const VIEW_FE_HOME_SIDEBAR3 ="frontends.home.sidebar3";
+const VIEW_FE_HOME_SIDEBAR4 ="frontends.home.sidebar4";
+const VIEW_FE_DETAIL = "frontends.post.detail";
+const VIEW_FE_HOME_SUB_HEADER = "frontends.home.sub_header";
+const VIEW_FE_DETAIL_SIDEBAR = "frontends.post.sidebar";
+const VIEW_FE_DETAIL_RELATION = "frontends.post.relation";
+const VIEW_FE_DETAIL_BY_CATEGORIES = "frontends.category.index";
+const VIEW_FE_DETAIL_BY_CATEGORIES_DETAIL = "frontends.category.detail";
+const VIEW_FE_DETAIL_BY_CATEGORIES_LIST_POST = "frontends.category.list_post";
+const VIEW_FE_PAGINATE = "frontends.category.paginate";
+const VIEW_FE_FEATURED = "frontends.common.featured";
+const VIEW_FE_HOT = "frontends.common.hot";
+const VIEW_FE_TRENDING = "frontends.common.trending";
+const VIEW_FE_POPULAR = "frontends.common.popular ";
+const VIEW_FE_SEARCH = "frontends.common.search ";
+
+const VIEW_FE_FOREX_INDEX = "frontends.forex.index";
+const VIEW_FE_MONEY_INDEX = "frontends.money.index";
+const VIEW_FE_DIVIDEND_INDEX = "frontends.dividend.index";
+const VIEW_FE_SEARCH_BY_SYMBOL = "frontends.common.search_by_symbol";
